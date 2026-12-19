@@ -30,3 +30,4 @@ A list of developer's personal websites that are interesting in their own way: d
 - [Sean Halpin](http://seanhalpin.io/) ![Sean Halpin](https://i.imgur.com/Tz6OPK8.png)
 - [Robby Leonardi](http://www.rleonardi.com/interactive-resume/) ![Robby Leonardi](https://i.imgur.com/L3DS84D.png)
 - [Andy B.](https://progapanda.org/) ![Andy B.](https://i.imgur.com/VQEUvUP.png)
+- [Shivam Mahajan](https://shivammahajan.com/) ![Shivam Mahajan](https://shivammahajan.com/peony-gold-1200x630.png)
